@@ -8,22 +8,23 @@
   <img src="https://readme-typing-svg.demolab.com?size=28&duration=4000&pause=1000&center=true&vCenter=true&width=700&lines=Android+ROM+Developer;Open+Source+Enthusiast;Tech+Explorer;Always+Learning+New+Things&color=00F5FF" alt="Typing animation: Android ROM Developer, Open Source Enthusiast, Tech Explorer, Always Learning New Things" />
 </p>
 
-<p align="center"> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00cc,50:3333ff,100:00ffcc&height=3" width="100%" alt="divider"/> </p>
+<p align="center"> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F5FF,50:66A6FF,100:3F5EFB&height=3" width="100%" alt="divider"/> </p>
 
 ### 🧑‍💻 About Me
-- 🔭 Maintaining multiple **Android Custom ROMs**
-- ⚙️ Contributor to **SuperiorOS, Infinity X, dotOS, PixysOS, ProjectSakura**
-- 🧩 Focused on **AOSP, performance & automation**
+- 📱 Currently building **Android Apps** (*Kotlin, Java*)
+- 🔭 Previously maintained multiple **Android Custom ROMs** (**SuperiorOS, Infinity X, dotOS, PixysOS, ProjectSakura**)
+- 🧩 Focused on **Android, performance & automation**
 - 🐧 Linux power user
 
 
 ### 🧠 Technologies & Tools
 
-- ⚙️ Android App Development — *Java, Kotlin*
-- 🧩 Custom ROM Development — *AOSP, Build System, Gerrit*
-- 🖥️ Linux Shell Scripting
-- 🧾 Git & GitHub Collaboration
-- 💻 Programming Languages — *C++, Bash, Python (basic)*
+<p>
+  <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java,cpp,python,bash,linux,git,github&theme=dark" alt="Tech Stack" />
+</p>
+
+- **Mobile & ROMs:** Android, AOSP, Gerrit, Java, Kotlin
+- **Systems & Scripting:** Linux, Bash, C++, Python, Git
 
 
 ### 📱 Devices I Use
@@ -45,7 +46,20 @@
 - [PixysOS](https://github.com/PixysOS)
 - [ProjectSakura](https://github.com/ProjectSakura)
 
-<p align="center"> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00cc,50:3333ff,100:00ffcc&height=3" width="100%" alt="divider"/> </p>
+<p align="center"> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F5FF,50:66A6FF,100:3F5EFB&height=3" width="100%" alt="divider"/> </p>
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Darkstar085&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=00F5FF" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Darkstar085&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5FF&fire=00F5FF&currStreakLabel=00F5FF" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Darkstar085&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF" alt="Top Languages" />
+</p>
+
+<p align="center"> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F5FF,50:66A6FF,100:3F5EFB&height=3" width="100%" alt="divider"/> </p>
 
 <h3 align="center">Connect With Me</h3>
 <p align="center">
