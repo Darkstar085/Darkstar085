@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="880" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1014"/>
+      <stop offset="100%" stop-color="#0e151a"/>
+    </linearGradient>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.16"/>
+    </pattern>
+    <clipPath id="avatarClip">
+      <rect x="74" y="84" width="128" height="128" rx="4"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .blink { animation: blink 1.1s steps(2, start) infinite; }
+      @keyframes blink { to { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="328" rx="10" fill="url(#bgGrad)" stroke="#1e2d34" stroke-width="1.5"/>
+
+  <path d="M1 11C1 5.477 5.477 1 11 1H869C874.523 1 879 5.477 879 11V34H1V11Z" fill="#121a20"/>
+  <line x1="1" y1="34" x2="879" y2="34" stroke="#1e2d34" stroke-width="1"/>
+  <rect x="16" y="10" width="18" height="14" rx="2.5" fill="#0c1216" stroke="#34d399" stroke-width="1"/>
+  <path d="M20 14.5L23.5 17L20 19.5M25 19.5H29.5" stroke="#34d399" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="42" y="21" fill="#52606d" font-size="11" class="mono">tmux 3.4</text>
+  <text x="440" y="22" text-anchor="middle" fill="#7d8590" font-size="12" class="mono">darkstar@Yui: ~/profile · bash_it (zork)</text>
+  <line x1="814" y1="21" x2="823" y2="21" stroke="#6b7a86" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="835" y="13" width="9" height="9" rx="1" stroke="#6b7a86" stroke-width="1.5" fill="none"/>
+  <path d="M856 13L865 22M865 13L856 22" stroke="#7d8590" stroke-width="1.5" stroke-linecap="round"/>
+
+  <rect x="16" y="48" width="244" height="240" rx="6" fill="#0c1216" stroke="#1b2a30" stroke-width="1"/>
+  <text x="28" y="66" fill="#34d399" font-size="11" class="mono">[pane 0: identity]</text>
+
+  <rect x="70" y="80" width="136" height="136" rx="6" fill="#090e11" stroke="#34d399" stroke-width="1.5"/>
+  <image href="data:image/jpeg;base64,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" x="74" y="84" width="128" height="128" clip-path="url(#avatarClip)" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="74" y="84" width="128" height="128" rx="4" fill="url(#scanlines)" opacity="0.35"/>
+
+  <text x="28" y="246" fill="#6b7a86" font-size="10.5" class="mono">┌─[<tspan fill="#34d399">darkstar</tspan>][<tspan fill="#38bdf8">Yui</tspan>][<tspan fill="#fbbf24">±</tspan>][<tspan fill="#34d399">main ✓</tspan>]</text>
+  <text x="28" y="268" fill="#6b7a86" font-size="12" class="mono">└─▪ <tspan fill="#e6edf3" font-weight="700">darkstar085 (S I P U N)</tspan></text>
+  <rect x="234" y="256" width="8" height="14" fill="#34d399" class="blink"/>
+
+  <rect x="274" y="48" width="590" height="240" rx="6" fill="#0c1216" stroke="#1b2a30" stroke-width="1"/>
+  <text x="288" y="66" fill="#34d399" font-size="11" class="mono">[pane 1: neofetch --github]</text>
+
+  <text x="292" y="96" fill="#38bdf8" font-size="14" font-weight="700" class="mono">darkstar085@github.com</text>
+  <line x1="292" y1="106" x2="844" y2="106" stroke="#1b2a30" stroke-width="1"/>
+
+  <text x="292" y="128" fill="#34d399" font-size="12.5" class="mono">user</text>
+  <text x="380" y="128" fill="#e6edf3" font-size="12.5" font-weight="700" class="mono">S I P U N (@darkstar085)</text>
+
+  <text x="292" y="150" fill="#34d399" font-size="12.5" class="mono">bio</text>
+  <text x="380" y="150" fill="#c9d1d9" font-size="12.5" class="mono">Noob AF.. Just trying to do something..</text>
+
+  <text x="292" y="172" fill="#34d399" font-size="12.5" class="mono">stack</text>
+  <text x="380" y="172" fill="#c9d1d9" font-size="12.5" class="mono">Kotlin · C++ · C · Shell · CSS</text>
+
+  <text x="292" y="194" fill="#34d399" font-size="12.5" class="mono">repos</text>
+  <text x="380" y="194" fill="#e6edf3" font-size="12.5" class="mono">30 public  ·  <tspan fill="#fbbf24">★ 36 stars</tspan></text>
+
+  <text x="292" y="216" fill="#34d399" font-size="12.5" class="mono">social</text>
+  <text x="380" y="216" fill="#c9d1d9" font-size="12.5" class="mono">80 followers  ·  Champua, Keonjhar, Odisha, India</text>
+
+  <text x="292" y="238" fill="#34d399" font-size="12.5" class="mono">web</text>
+  <text x="380" y="238" fill="#38bdf8" font-size="12.5" class="mono">darkstar085.github.io</text>
+
+  <rect x="292" y="256" width="18" height="10" rx="2" fill="#1f2937"/>
+  <rect x="313" y="256" width="18" height="10" rx="2" fill="#ef4444"/>
+  <rect x="334" y="256" width="18" height="10" rx="2" fill="#34d399"/>
+  <rect x="355" y="256" width="18" height="10" rx="2" fill="#fbbf24"/>
+  <rect x="376" y="256" width="18" height="10" rx="2" fill="#38bdf8"/>
+  <rect x="397" y="256" width="18" height="10" rx="2" fill="#a78bfa"/>
+  <rect x="418" y="256" width="18" height="10" rx="2" fill="#2dd4bf"/>
+  <rect x="439" y="256" width="18" height="10" rx="2" fill="#e6edf3"/>
+  <text x="844" y="265" text-anchor="end" fill="#52606d" font-size="11" class="mono">shell: bash_it (zork) · live api</text>
+
+  <path d="M1 300H879V319C879 324.523 874.523 329 869 329H11C5.477 329 1 324.523 1 319V300Z" fill="#0d1317"/>
+  <line x1="1" y1="300" x2="879" y2="300" stroke="#1b2a30" stroke-width="1"/>
+  <rect x="16" y="305" width="66" height="18" rx="3" fill="#34d399"/>
+  <text x="49" y="318" text-anchor="middle" fill="#071013" font-size="11" font-weight="700" class="mono">NORMAL</text>
+  <text x="94" y="318" fill="#8b949e" font-size="11" class="mono">0:profile*   1:repos   2:activity   3:connect</text>
+  <text x="862" y="318" text-anchor="end" fill="#6b7a86" font-size="11" class="mono">UTF-8 | LIVE | 100%</text>
+
+  <rect x="1" y="1" width="878" height="328" rx="10" fill="url(#scanlines)" opacity="0.28"/>
+</svg>

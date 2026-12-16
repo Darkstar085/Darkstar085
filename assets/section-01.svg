@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="36" viewBox="0 0 880 36" fill="none">
+  <rect x="1" y="1" width="878" height="34" rx="6" fill="#0d1317" stroke="#1b2a30" stroke-width="1"/>
+  <rect x="12" y="8" width="48" height="20" rx="4" fill="#132622" stroke="#1e463a" stroke-width="1"/>
+  <text x="36" y="22" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">[01]</text>
+  <text x="70" y="22" fill="#e6edf3" font-size="12" font-weight="700" letter-spacing="1" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">SELECTED REPOSITORIES</text>
+  <text x="864" y="22" text-anchor="end" fill="#6b7a86" font-size="11" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">30 PUBLIC REPOS</text>
+</svg>
