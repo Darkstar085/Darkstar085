@@ -1,0 +1,29 @@
+name: Monthly Actions Cleanup
+
+on:
+  schedule:
+    # Monthly at 04:37 AM IST (23:07 UTC on the 1st -> 04:37 IST on the 2nd)
+    - cron: '7 23 1 * *'
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  cleanup-runs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete old workflow runs (keep latest 5)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          run_ids=$(gh api "repos/${{ github.repository }}/actions/runs?per_page=100" \
+            --jq '.workflow_runs | sort_by(.created_at) | reverse | .[5:] | .[].id')
+          if [ -z "$run_ids" ]; then
+            echo "No old workflow runs to delete."
+            exit 0
+          fi
+          for id in $run_ids; do
+            echo "Deleting workflow run $id"
+            gh api -X DELETE "repos/${{ github.repository }}/actions/runs/$id" || true
+          done

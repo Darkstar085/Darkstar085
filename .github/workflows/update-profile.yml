@@ -1,0 +1,39 @@
+name: Update GitHub Profile Stats
+
+on:
+  schedule:
+    # Every Wednesday at 02:17 AM IST (Tuesday 20:47 UTC) to avoid top-of-hour queue
+    - cron: '47 20 * * 2'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Refresh profile SVGs and top repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_profile.py
+
+      - name: Commit and push if changed
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes detected, skipping commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/
+          git commit -m "chore(profile): refresh GitHub stats and top repositories" -m $'- Update weekly CRT terminal profile SVGs from GitHub GraphQL.\n- Refresh active streak, language stack, and latest 4 repositories.' -m "Signed-off-by: S I P U N <sipunkumar85@gmail.com>"
+          git push
