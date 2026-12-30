@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Darkstar085/odisha-epaper"><img src="assets/repo-1.svg" alt="odisha-epaper" width="49%" /></a>
-  <a href="https://github.com/Darkstar085/kernel_xiaomi_whyred"><img src="assets/repo-2.svg" alt="kernel_xiaomi_whyred" width="49%" /></a>
-  <a href="https://github.com/Darkstar085/Docora"><img src="assets/repo-3.svg" alt="Docora" width="49%" /></a>
-  <a href="https://github.com/Darkstar085/Wallora"><img src="assets/repo-4.svg" alt="Wallora" width="49%" /></a>
+  <a href="https://github.com/Darkstar085/darkstar085.github.io"><img src="assets/repo-1.svg" alt="darkstar085.github.io" width="49%" /></a>
+  <a href="https://github.com/Darkstar085/Docora"><img src="assets/repo-2.svg" alt="Docora" width="49%" /></a>
+  <a href="https://github.com/Darkstar085/odisha-epaper"><img src="assets/repo-3.svg" alt="odisha-epaper" width="49%" /></a>
+  <a href="https://github.com/Darkstar085/Downly"><img src="assets/repo-4.svg" alt="Downly" width="49%" /></a>
 </p>
 
 <p align="center">

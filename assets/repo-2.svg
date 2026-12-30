@@ -3,13 +3,13 @@
   <rect x="1" y="1" width="428" height="32" rx="8" fill="#11191f"/>
   <line x1="1" y1="33" x2="429" y2="33" stroke="#1d2b32" stroke-width="1"/>
   <rect x="14" y="14" width="6" height="6" rx="1" fill="#34d399"/>
-  <text x="28" y="21" fill="#e6edf3" font-size="12.5" font-weight="700" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">[2] kernel_xiaomi_whyred</text>
-  <text x="414" y="21" text-anchor="end" fill="#6b7a86" font-size="11.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">C</text>
+  <text x="28" y="21" fill="#e6edf3" font-size="12.5" font-weight="700" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">[2] Docora</text>
+  <text x="414" y="21" text-anchor="end" fill="#6b7a86" font-size="11.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">Kotlin</text>
 
-  <text x="16" y="58" fill="#38bdf8" font-size="12" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">&gt; github.com/Darkstar085/kernel_xiaomi_whyred</text>
-  <text x="16" y="84" fill="#9ca3af" font-size="11.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">Kernel tree for Redmi Note 5 Pro (Whyred)</text>
-  <text x="16" y="102" fill="#9ca3af" font-size="11.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"></text>
+  <text x="16" y="58" fill="#38bdf8" font-size="12" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">&gt; github.com/Darkstar085/Docora</text>
+  <text x="16" y="84" fill="#9ca3af" font-size="11.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">Offline document viewer and editor for Android,</text>
+  <text x="16" y="102" fill="#9ca3af" font-size="11.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">powered by a native Rust engine.</text>
 
   <line x1="14" y1="132" x2="416" y2="132" stroke="#18242a" stroke-width="1"/>
-  <text x="16" y="152" fill="#6b7a86" font-size="11" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">C  ·  <tspan fill="#fbbf24">★ 2</tspan>  ·  Forks 3  ·  OSS</text>
+  <text x="16" y="152" fill="#6b7a86" font-size="11" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">Kotlin  ·  <tspan fill="#fbbf24">★ 0</tspan>  ·  Forks 0  ·  OSS</text>
 </svg>
